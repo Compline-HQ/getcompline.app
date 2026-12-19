@@ -214,7 +214,7 @@
         if (!e.isIntersecting) return;
         var kids = e.target.querySelectorAll(".reveal");
         kids.forEach(function (el, i) {
-          el.style.transitionDelay = reduce ? "0ms" : (60 + (i % 4) * 15) + "ms";
+          el.style.transitionDelay = reduce ? "0ms" : (60 + (i % 3) * 15) + "ms";
           el.classList.add("in");
         });
         if (e.target.classList.contains("rings") || e.target.querySelector(".rings")) {

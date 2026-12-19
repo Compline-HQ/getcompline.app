@@ -225,6 +225,7 @@ h1 .g {
   background: rgba(8, 9, 11, .55); border: 1px solid var(--line); color: var(--ice);
 }
 .now-meta { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; }
+.now-copy { min-width: 0; flex: 1; }
 .now-k { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
 .now-cmd { display: flex; align-items: center; gap: 5px; margin-top: 3px; font-size: 13px; font-weight: 500; }
 .now-sub { margin-top: 3px; font-size: 9px; line-height: 12px; color: var(--muted); white-space: nowrap; }
@@ -479,13 +480,15 @@ footer p a { color: var(--muted); }
   .actions { margin-top: 24px; flex-direction: column; gap: 10px; }
   .actions .btn, .actions .ghost { width: 100%; height: 52px; }
   .note { margin-top: 14px; }
-  .stage { height: 600px; margin-top: 36px; overflow: hidden; }
+  .stage { height: 648px; margin-top: 36px; overflow: hidden; }
+  .now-sub { white-space: normal; }
+  .now-score { font-size: 32px; line-height: 32px; }
   .hero .phone {
     right: auto; left: 50%; top: 0; width: 270px; height: 585px; border-radius: 42px;
     animation-name: phone-in-m;
   }
   .hero .phone .scr { width: 256px; height: 571px; border-radius: 35px; }
-  .hero .cap { right: auto; left: 0; width: 100%; top: 596px; }
+  .hero .cap { right: auto; left: 0; width: 100%; top: 604px; }
   .chip { display: none; }
   .radar { right: 50%; top: -20px; width: 560px; height: 560px; transform: translateX(50%); }
   .radar .sweep { transform-origin: 350px 350px; }
